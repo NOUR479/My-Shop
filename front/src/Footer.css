@@ -1,0 +1,33 @@
+/* Import d'une jolie police Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+
+/* Titre du footer */
+.footer-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+  text-decoration: underline;
+  color: #0d6efd; /* Bleu Bootstrap */
+}
+
+/* Texte général (blanc cassé) */
+.footer-text {
+  color: #e0e0e0;
+}
+
+/* Lien avec effet de soulignement au survol */
+.footer-link {
+  color: #e0e0e0;
+  margin-bottom: 0.5rem;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+.containerf {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}

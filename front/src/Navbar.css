@@ -1,0 +1,122 @@
+/* src/components/Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 0 8px 8px rgba(0,0,0,0.2);
+  position: sticky;
+  max-height: 70px;
+  top: 0;
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  
+  max-height: max-content;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo img {
+  width: 50px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color: #4aabeb;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.navbar-links li a:hover {
+  transition: color 0.3s ease;
+  text-decoration: underline;
+}
+li .nav-link :hover {
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+
+.logo {
+  height: 50px; /* ✅ ajuste cette valeur */
+  width: auto;
+  object-fit: cover;    /* important pour bien cadrer l'image */
+  border-radius: 50%;
+}
+#compte {
+  height: 50px;
+  width: 50px   ;
+  border-radius: 50%;
+}
+#compte img :hover{
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+  position: absolute;
+}
+
+.navbar-brand {
+  font-size: 30px;
+  padding: 20px;
+  font-family:Georgia, 'Times New Roman', Times, serif, Geneva, Tahoma, sans-serif, 'Times New Roman', Times, serif;
+  font-weight: 545;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+  color: #7fafdf !important;
+}
+#search-form {
+  display: flex;
+  align-items: center;
+
+}
+#search-form input {
+  padding: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+#search-form button {
+  padding: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: transparent;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+.dropdown-menu {
+  background-color: white; /* couleur du fond */
+  border-radius: 8px;      /* coins arrondis */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* ombre douce */
+  border: none;            /* enlever la bordure par défaut */
+  padding: 0.5rem 0;        /* espace intérieur */
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #f8f9fa; /* couleur au survol */
+}
+#navbarNav{
+  background-color: #f8f9fa;
+  border-radius: 8px;       /* Coins arrondis (optionnel) */
+  padding: 1rem; 
+}

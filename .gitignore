@@ -1,0 +1,17 @@
+# Node
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
+.env.local
+
+# Python (si backend Python)
+venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,35 @@
+.category-card {
+  border: none;
+  transition: transform 0.3s ease;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+.category-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hover-text:hover {
+  
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-size: 2.6rem;
+  transition: 0.3s ease;
+}
+.card-img-hover img {
+  width: 100%;           /* prend toute la largeur de la carte */
+  height: 200px;         /* hauteur fixe pour toutes */
+  object-fit: cover;     /* rogne et centre l’image sans la déformer */
+  border-radius: 8px 8px 0 0;
+  transition: transform 0.3s ease;
+}
+.containerC{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  max-width: 1200px; /* Ajustez la largeur maximale selon vos besoins */
+  margin: auto; /* Centre le conteneur */
+}
+
+

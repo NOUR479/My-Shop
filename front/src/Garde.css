@@ -1,0 +1,12 @@
+/* Structure générale */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+.bg-imag{
+    background-image: url("./images/bg2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

@@ -1,0 +1,41 @@
+.add-product {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 600px; 
+  padding: 30px;
+  margin: 40px auto; 
+  border-radius: 8px;
+  background: white;
+  box-shadow:  12px 12px rgba(0,0,0,0.1);
+}
+
+.addproduct-itemfield {
+  box-sizing: border-box;
+  width: 100%;
+  height: 50px;
+  border-radius: 4px;
+  padding-left: 15px;
+  border: 1px solid #c3c3c3;
+  outline: none;
+  color: #7b7b7b;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 15px;
+}
+
+.add-product-selector {
+  padding: 10px;
+  width: 100%;
+  height: 50px;
+  font-size: 14px;
+  color: #7b7b7b;
+  border: 1px solid #7b7b7b8d;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.addproduct-btn {
+  margin-top: 20px;
+  width: 160px;
+  border-radius: 6px;
+}

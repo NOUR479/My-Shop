@@ -1,0 +1,73 @@
+body {
+  background-image: url("./images/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  height: 100vh;
+}
+h1 {
+  margin: 20px;
+  padding: 20px;
+  text-align: center;
+  color: #4aabeb;
+  font-size: 34px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+}
+p {
+  margin-right: 9px;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  color: #666;
+}
+input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+.inputbutton {
+  margin-top: 2px;
+  margin-bottom: 20px;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+}
+.mdpoublie {
+  text-align: center;
+  color: #4aabeb;
+  font-size: 16px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  margin-top: 20px;
+  cursor: pointer;
+  border: 1px solid #4aabeb;
+  padding: 10px;
+  margin: 50px;
+  background-color: rgba(255, 255, 255, 0.4); /* semi-transparent */
+  backdrop-filter: blur(10px); /* effet de flou */
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  border-radius: 20px;
+  width: 90%;
+  max-width: 400px;
+  margin: 50px auto;
+
+  display: flex;
+  flex-direction: column;
+}
+button {
+  background-color: #4aabeb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}

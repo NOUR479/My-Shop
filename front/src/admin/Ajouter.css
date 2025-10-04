@@ -1,0 +1,23 @@
+.add-categ {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  margin: 40px auto;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 3px 3px rgba(0, 0, 0, 0.1);
+}
+.addCateg-itemfield {
+  box-sizing: border-box;
+  width: 100%;
+  height: 50px;
+  border-radius: 4px;
+  padding-left: 15px;
+  border: 1px solid #c3c3c3;
+  outline: none;
+  color: #7b7b7b;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 15px;
+}

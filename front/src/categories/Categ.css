@@ -1,0 +1,12 @@
+.fixed-card {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.fixed-card img {
+  height: 300px;
+  object-fit: cover;
+  border-radius: 5px 5px 0 0;
+}

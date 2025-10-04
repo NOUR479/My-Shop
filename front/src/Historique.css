@@ -1,0 +1,21 @@
+.his-bg {
+  background: #fdf6f0; /* pastel doux */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.commandes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* auto-resize */
+  gap: 20px;
+  justify-content: center;
+}
+
+.commande-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+}
