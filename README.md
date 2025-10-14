@@ -2,7 +2,7 @@ NourShop is a full-featured e-commerce web application built using the PERN stac
 
 Features
 
-🧾 Product Management – View, search, and filter products
+🧾 Product Management – View products
 
 🛒 Shopping Cart – Add, remove, and update items in your cart
 
