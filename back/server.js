@@ -1,13 +1,16 @@
 const express = require("express");
 const app = express();
 const cors = require("cors");
-const port = 5000;
 const pool = require("./config/db");
 const cookieParser = require("cookie-parser");
+const dotenv = require("dotenv");
+dotenv.config();
+
+const port = process.env.PORT || 5000;
 
 //middleware
 app.use(cors());
-app.use(express.json()); //read data
+app.use(express.json());
 app.use(cookieParser());
 
 //prod

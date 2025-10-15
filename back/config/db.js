@@ -1,16 +1,19 @@
-const {Pool}=require('pg');
+const { Pool } = require("pg");
+const dotenv = require("dotenv");
+dotenv.config();
 
-const pool=new Pool ({
-    user: 'postgres',
-    host: 'localhost',
-    database: 'nourshop',
-    password: '0000',
-    port: 5432
-    });
+const pool = new Pool({
+  connectionString: process.env.DATABASE_URL,
+  ssl:
+    //{ rejectUnauthorized: false,}
+    process.env.NODE_ENV === "production"
+      ? { rejectUnauthorized: false }
+      : false,
+});
 
-    pool.connect()
-        .then(()=>console.log("Connerté a PG!"))
-        .catch((err)=>console.log(err));
+pool
+  .connect()
+  .then(() => console.log("Connerté a PG!"))
+  .catch((err) => console.log(err));
 
-    module.exports=pool;
-
+module.exports = pool;
