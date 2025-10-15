@@ -9,6 +9,7 @@ import {
   Modal,
   Form,
 } from "react-bootstrap";
+import { API_URL } from "../api";
 
 function User() {
   const [users, setUsers] = useState([]);
@@ -25,7 +26,7 @@ function User() {
   });
   //get users
   useEffect(() => {
-    fetch("http://localhost:5000/api/users")
+    fetch(`${API_URL}/api/users`)
       .then((res) => res.json())
       .then((data) => {
         const items = Array.isArray(data) ? data : data.result;
@@ -51,7 +52,7 @@ function User() {
     if (!selectedUser) return;
     try {
       const res = await fetch(
-        `http://localhost:5000/api/users/upAdmin/${selectedUser.user_id}`,
+        `${API_URL}/api/users/upAdmin/${selectedUser.user_id}`,
         {
           method: "PUT",
           headers: {
@@ -78,7 +79,7 @@ function User() {
   const handleDelete = async () => {
     try {
       console.log(selectedUser.user_id);
-      await fetch(`http://localhost:5000/api/users/${selectedUser.user_id}`, {
+      await fetch(`${API_URL}/api/users/${selectedUser.user_id}`, {
         method: "DELETE",
       });
       setUsers(users.filter((user) => user.user_id !== selectedUser.user_id));

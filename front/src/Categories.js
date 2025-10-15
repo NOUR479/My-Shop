@@ -4,12 +4,13 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min";
 import { Container, Row, Col, Card } from "react-bootstrap";
 import { useState } from "react";
+import { API_URL } from "./api";
 
 function Categories({ setPath, setSelectedCategory }) {
   const [categories, setCategories] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/categories")
+    fetch(`${API_URL}/api/categories`)
       .then((res) => res.json())
       .then((data) => {
         const items = Array.isArray(data) ? data : data.result;

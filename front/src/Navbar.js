@@ -9,6 +9,7 @@ import "./Navbar.css";
 import { useSnapshot } from "valtio";
 import { store } from "./store/Store";
 import { suppProd, suppTous } from "./store/Actions";
+import { API_URL } from "./api";
 
 function Navbar({ setPath, setSelectedCategory }) {
   const snap = useSnapshot(store);
@@ -55,7 +56,7 @@ function Navbar({ setPath, setSelectedCategory }) {
     try {
       const user_id = userInfo.user_id;
       const response = await fetch(
-        `http://localhost:5000/api/users/${user_id}`,
+        `${API_URL}/api/users/${user_id}`,
         {
           method: "PUT",
           headers: {
@@ -83,7 +84,7 @@ function Navbar({ setPath, setSelectedCategory }) {
       const user_id = userInfo.user_id;
       console.log(user_id);
       const response = await fetch(
-        `http://localhost:5000/api/users/${user_id}`,
+        `${API_URL}/api/users/${user_id}`,
         {
           method: "DELETE",
           headers: {
@@ -105,7 +106,7 @@ function Navbar({ setPath, setSelectedCategory }) {
 
   const handlePayment = async () => {
     //console.log(store.panier);
-    fetch("http://localhost:5000/api/panierProd", {
+    fetch(`${API_URL}/api/panierProd`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({

@@ -4,6 +4,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min";
 import "./Categ.css";
 import { ajoutProd } from "../store/Actions";
+import { API_URL } from "../api";
 
 
 function Categ({ selectedCategory,setPath }) {
@@ -13,7 +14,7 @@ function Categ({ selectedCategory,setPath }) {
   //prod selon categ
   useEffect(() => {
     if (selectedCategory) {
-      fetch(`http://localhost:5000/api/products/${selectedCategory}`)
+      fetch(`${API_URL}/api/products/${selectedCategory}`)
         .then((res) => res.json())
         .then((data) => {
           const items = Array.isArray(data) ? data : data.result;

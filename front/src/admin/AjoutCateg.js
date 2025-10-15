@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./Ajouter.css";
+import { API_URL } from "../api";
 
 function AjoutCateg() {
   const [name, setName] = useState("");
@@ -10,7 +11,7 @@ function AjoutCateg() {
     e.preventDefault();
     try {
       const body = { name, image, path };
-      const response = await fetch("http://localhost:5000/api/categories", {
+      const response = await fetch(`${API_URL}/api/categories`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),

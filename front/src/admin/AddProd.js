@@ -1,6 +1,10 @@
 import React from "react";
 import "./AddProd.css";
 import { useState } from "react";
+import { API_URL } from "../api";
+
+
+
 const AddProd = () => {
   const [name, setName] = useState("");
   const [description, setDescription] = useState("");
@@ -13,7 +17,7 @@ const AddProd = () => {
     e.preventDefault();
     try {
       const body = { name, description, price, image_url, category,nb };
-      const response = await fetch("http://localhost:5000/api/products", {
+      const response = await fetch(`${API_URL}/api/products`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),

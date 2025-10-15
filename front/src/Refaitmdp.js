@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 import "./Mdpoublie.css";
+import {API_URL} from './api'
+
 const Refaitmdp = () => {
   const userInfos = JSON.parse(localStorage.getItem("userInfos") || {});
   console.log({ userInfos });
@@ -16,7 +18,7 @@ const Refaitmdp = () => {
     //const userId = userInfos.user_id;
     try {
       const response = await fetch(
-        "http://localhost:5000/api/login/updatemdp",
+        `${API_URL}/api/login/updatemdp`,
         {
           method: "PUT",
           headers: { "Content-Type": "application/json" },

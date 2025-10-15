@@ -1,6 +1,7 @@
 import "./Home.css";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
+import { API_URL } from "./api";
 
 
 const HomePage = () => {
@@ -20,7 +21,7 @@ const HomePage = () => {
     event.preventDefault();
     try {
       const body = { email, password };
-      const response = await fetch("http://localhost:5000/api/login/login", {
+      const response = await fetch(`${API_URL}/api/login/login`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),

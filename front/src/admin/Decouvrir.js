@@ -1,6 +1,7 @@
 import React from "react";
 import { Row, Col, Card } from "react-bootstrap";
 import { useState, useEffect } from "react";
+import { API_URL } from "../api";
 
 function Decouvrir() {
   const [stats, setStats] = useState({
@@ -10,7 +11,7 @@ function Decouvrir() {
     categories: 0,
   });
   useEffect(() => {
-    fetch("http://localhost:5000/api/stat")
+    fetch(`${API_URL}/api/stat`)
       .then((res) => res.json())
       .then((data) => setStats(data))
       .catch((err) => console.log(err));

@@ -1,6 +1,7 @@
 import React from "react";
 import { useState, useEffect } from "react";
 import { Modal, Form, Button, Table } from "react-bootstrap";
+import { API_URL } from "../api";
 
 function Panier() {
   const [paniers, setPaniers] = useState([]);
@@ -33,7 +34,7 @@ function Panier() {
   }, [selectedPanier]);
   //get panier
   useEffect(() => {
-    fetch("http://localhost:5000/api/panier/getAll") // ton backend
+    fetch(`${API_URL}/api/panier/getAll`) // ton backend
       .then((res) => res.json())
       .then((data) => setPaniers(data))
       .catch((err) => console.error(err));
@@ -42,7 +43,7 @@ function Panier() {
   const handleUpdate = async () => {
     if (!selectedPanier) return;
     try {
-      const res = await fetch(`http://localhost:5000/api/panier`, {
+      const res = await fetch(`${API_URL}/api/panier`, {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
@@ -68,7 +69,7 @@ function Panier() {
   const handleSupp = async () => {
     if (!selectedPanier) return;
     try {
-      const res = await fetch(`http://localhost:5000/api/panier`, {
+      const res = await fetch(`${API_URL}/api/panier`, {
         method: "DELETE",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ id_panier: selectedPanier.id_panier }),

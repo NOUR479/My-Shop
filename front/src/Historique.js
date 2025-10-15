@@ -2,6 +2,7 @@ import React, { useState, useEffect, use } from "react";
 import "./Historique.css";
 import { Container, Card, Row, Col, Button, Modal } from "react-bootstrap";
 import { useNavigate } from "react-router";
+import { API_URL } from "./api";
 
 function Historique() {
   const userInfo = JSON.parse(localStorage.getItem("userInfo"));
@@ -15,7 +16,7 @@ function Historique() {
   const [selectedCommande, setSelectedCommande] = useState({});
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/panier/get", {
+    fetch(`${API_URL}/api/panier/get`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ user_id: userInfo.user_id }),
@@ -27,7 +28,7 @@ function Historique() {
       .catch((error) => console.error("Error fetching data:", error));
   }, []);
   useEffect(() => {
-    fetch("http://localhost:5000/api/panierProd/prods",
+    fetch(`${API_URL}/api/panierProd/prods`,
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -44,7 +45,7 @@ function Historique() {
   };
   const handleDelete = async () => {
     try {
-      const res = await fetch(`http://localhost:5000/api/panier`, {
+      const res = await fetch(`${API_URL}/api/panier`, {
         method: "DELETE",
 
         headers: {

@@ -9,6 +9,7 @@ import {
   Modal,
   Form,
 } from "react-bootstrap";
+import { API_URL } from "../api";
 
 function Categ() {
   const [categories, setCategories] = useState([]);
@@ -34,7 +35,7 @@ function Categ() {
 
   //get catgs
   useEffect(() => {
-    fetch("http://localhost:5000/api/categories")
+    fetch(`${API_URL}/api/categories`)
       .then((res) => res.json())
       .then((data) => {
         const items = Array.isArray(data) ? data : data.result;
@@ -48,7 +49,7 @@ function Categ() {
     if (!SelelctedCateg) return;
     try {
       const res = await fetch(
-        `http://localhost:5000/api/categories/${SelelctedCateg.id}`,
+        `${API_URL}/api/categories/${SelelctedCateg.id}`,
         {
           method: "PUT",
           headers: {"Content-Type": "application/json"},
@@ -75,7 +76,7 @@ function Categ() {
   const handleSupp = async () => {
     try {
       const res = await fetch(
-        `http://localhost:5000/api/categories/${SelelctedCateg.id}`,
+        `${API_URL}/api/categories/${SelelctedCateg.id}`,
         {method: "DELETE", }
       );
       if (res.ok) {

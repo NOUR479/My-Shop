@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router";
 import { Modal, Button } from "react-bootstrap";
+import { API_URL } from "../api";
 
 function NavbarA({ setPath }) {
   const navigate = useNavigate();
@@ -37,7 +38,7 @@ function NavbarA({ setPath }) {
     try {
       const user_id = userInfo.user_id;
       const response = await fetch(
-        `http://localhost:5000/api/users/${user_id}`,
+        `${API_URL}/api/users/${user_id}`,
         {
           method: "PUT",
           headers: {

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Modal, Form, Button, Table, Pagination } from "react-bootstrap";
+import { API_URL } from "../api";
 
 function ListProd() {
   const [products, setProducts] = useState([]);
@@ -33,7 +34,7 @@ function ListProd() {
 
   // get prods
   useEffect(() => {
-    fetch("http://localhost:5000/api/products")
+    fetch(`${API_URL}/api/products`)
       .then((res) => res.json())
       .then((data) => setProducts(data))
       .catch((err) => console.error(err));
@@ -44,7 +45,7 @@ function ListProd() {
     if (!selectedProd) return;
     try {
       const res = await fetch(
-        `http://localhost:5000/api/products/${selectedProd.id}`,
+        `${API_URL}/api/products/${selectedProd.id}`,
         {
           method: "PUT",
           headers: { "Content-Type": "application/json" },
@@ -72,7 +73,7 @@ function ListProd() {
     if (!selectedProd) return;
     try {
       const res = await fetch(
-        `http://localhost:5000/api/products/${selectedProd.id}`,
+        `${API_URL}/api/products/${selectedProd.id}`,
         { method: "DELETE" }
       );
       if (res.ok) {

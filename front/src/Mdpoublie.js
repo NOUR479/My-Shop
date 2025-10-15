@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import "./Mdpoublie.css";
 import { useNavigate } from "react-router-dom";
+import { API_URL } from "./api";
 
 const Mdpoublie = () => {
  // const navigate = useNavigate();
@@ -11,7 +12,7 @@ const Mdpoublie = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await fetch("http://localhost:5000/api/login/mdpoublie", {
+      await fetch(`${API_URL}/api/login/mdpoublie`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email }),

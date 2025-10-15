@@ -1,6 +1,7 @@
 import "./Home.css";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
+import { API_URL } from "./api";
 
 const Sinscrire = () => {
   const [nom, setNom] = useState("");
@@ -16,7 +17,7 @@ const Sinscrire = () => {
     event.preventDefault();
     alert("Client enregistré!");
     const body = { nom, prenom, adresse, telephone, email, password };
-    const response = await fetch("http://localhost:5000/api/users", {
+    const response = await fetch(`${API_URL}/api/users`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body),
