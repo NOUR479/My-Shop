@@ -10,8 +10,4 @@ build/
 # Env
 .env
 .env.local
-
-# Python (si backend Python)
-venv/
-__pycache__/
-*.pyc
+.log
