@@ -15,7 +15,7 @@ const HomePage = () => {
   };
 
   const gotomdp = () => {
-    window.location.href = "/Mdpoublie";
+    navigate("/Mdpoublie");
   };
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -40,9 +40,9 @@ const HomePage = () => {
         localStorage.setItem("token", data.token);
         //console.log(data.user);
         if (data.user.isAdmin) {
-          window.location = "/PageAdmin";
+          navigate("/PageAdmin");
         } else {
-          window.location = "/Gardepage";
+          navigate("/Gardepage");
         }
       } else {
         alert("Email ou mot de passe incorrect !");
@@ -92,7 +92,7 @@ const HomePage = () => {
               Cliquez ici
             </span>
           </p>
-          <button type="sumbit">Se connecter</button>
+          <button type="submit">Se connecter</button>
           <br />
 
           <p>
